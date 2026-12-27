@@ -1,0 +1,13 @@
+{
+  "name": "my_page",
+  "version": "0.1.0",
+  "description": "A small static page about the novel Master and Commander",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

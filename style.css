@@ -1,0 +1,28 @@
+:root {
+  --accent: #1f4e79;
+  --text: #1c2530;
+  --background: #f7f5ef;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 1.125rem/1.6 Georgia, serif;
+}
+
+main {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+h1,
+h2 {
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+.intro {
+  font-size: 1.25rem;
+}
