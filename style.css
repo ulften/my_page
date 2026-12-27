@@ -1,5 +1,5 @@
 :root {
-  --accent: #1f4e79;
+  --accent: #2f5d50;
   --text: #1c2530;
   --background: #f7f5ef;
 }
@@ -25,4 +25,11 @@ h2 {
 
 .intro {
   font-size: 1.25rem;
+}
+
+footer {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 0 1.25rem 2rem;
+  font-size: 0.9rem;
 }
