@@ -1,5 +1,5 @@
 :root {
-  --accent: #2f5d50;
+  --accent: #7a2e2e;
   --text: #1c2530;
   --background: #f7f5ef;
 }
@@ -9,6 +9,23 @@ body {
   background: var(--background);
   color: var(--text);
   font: 1.125rem/1.6 Georgia, serif;
+}
+
+header {
+  border-bottom: 1px solid var(--accent);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+}
+
+nav a {
+  color: var(--accent);
 }
 
 main {
