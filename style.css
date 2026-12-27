@@ -43,3 +43,10 @@ h2 {
 .intro {
   font-size: 1.25rem;
 }
+
+footer {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 0 1.25rem 2rem;
+  font-size: 0.9rem;
+}
